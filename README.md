@@ -1,3 +1,7 @@
+> [!WARNING]
+> **Status: ?? Archived / Offline**
+> This project was successfully deployed on a Linux Cloud VPS for production testing and grading. The live server has been spun down to optimize cloud costs, but the full architecture, source code, and deployment workflows are available below for review.
+
 # 📁 Cloud Computing - File Management SaaS (Frontend)
 
 Welcome to the Frontend repository for **Cloud Computing**, a modern Software as a Service (SaaS) file management application.
@@ -56,3 +60,4 @@ npm run build
 
 ---
 *Developed for SaaS file management demonstration and evaluation purposes.*
+
